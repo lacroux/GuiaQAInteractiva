@@ -1,4 +1,4 @@
-[readme_qa_prep_studio_offline.md](https://github.com/user-attachments/files/36728466/readme_qa_prep_studio_offline.md)
+[readme_qa_prep_studio_offline.md](https://github.com/user-attachments/files/36769305/readme_qa_prep_studio_offline.md)
 # 🐛 QA Prep Studio (Offline · Sin API)
 
 **QA Prep Studio Offline** es una aplicación web interactiva y gamificada en un solo archivo (`qa_prep_studio_offline.html` o renombrado a `index.html`), diseñada para estudiar y practicar para entrevistas técnicas de **QA Engineer (Junior / Intermedio)** **sin necesidad de API Key ni conexión a servicios externos de IA**.
@@ -7,7 +7,7 @@ Funciona 100% en el navegador, guardando tu progreso de forma local en `localSto
 
 ## ✨ Características principales
 
-* **📚 Guía de Estudio Interactiva (7 módulos):**
+* **📚 Guía de Estudio Interactiva (9 módulos con definiciones "Qué es y para qué se usa"):**
   1. **Flujo Ágil, DoR, DoD y Pesaje de HDU** (Scrum, Shift-Left Testing, escala Fibonacci).
   2. **Gestión de Pruebas en Jira + Xray** (Trazabilidad, estados `PASSED` / `FAILED` / `BLOCKED` y estructura de un Bug profesional).
   3. **Pruebas de API REST / JSON y Newman** (Métodos HTTP, códigos de estado, aserciones en Postman y CLI para CI/CD).
@@ -15,12 +15,14 @@ Funciona 100% en el navegador, guardando tu progreso de forma local en `localSto
   5. **SAP FI** (Partidas abiertas vs. compensadas, conciliación bancaria, abonos, `FB08` vs. `FBRA`, T-Codes y *edge cases*).
   6. **TypeScript para QA** (`interface`, *Union Types*, `any` vs. `unknown` vs. `void`, `async/await` y promesas).
   7. **Playwright** (*Locators* resilientes como `getByRole`/`getByLabel`, *auto-waiting*, aserciones *web-first*, *Page Object Model* y pruebas de API con `request`).
+  8. **Git & CI/CD básico para QA** (Ramas, *Pull Requests*, conflictos y flujos en GitHub Actions).
+  9. **Tácticas y Técnicas de Prueba QA** (Partición de Equivalencia, Valores Límite, *Smoke* / *Sanity* / Regresión y Severidad vs. Prioridad).
 
-* **🃏 Flashcards (28 tarjetas):** 4 tarjetas por cada uno de los 7 módulos, con efecto 3D giratorio, filtro por categoría y botón **Barajar tarjetas**.
-* **🏆 Quiz Interactivo (28 preguntas):** Retroalimentación inmediata, opción de **Ronda rápida (8)** o **Quiz completo (28)**.
+* **🃏 Flashcards (36 tarjetas):** 4 tarjetas por cada uno de los 9 módulos, con efecto 3D giratorio, filtro por categoría y botón **Barajar tarjetas**.
+* **🏆 Quiz Interactivo (36 preguntas):** Retroalimentación inmediata, opción de **Ronda rápida (8)** o **Quiz completo (36)**.
 * **💻 Simulador Práctico (100% Local):**
   * **Constructor de Bug en Jira:** Evalúa tu redacción (título objetivo, resultado esperado y resultado obtenido) y ofrece un *Ejemplo Pro*.
-  * **Roleplay Guiado (14 escenarios):** 2 escenarios de entrevista por cada módulo, filtrables por tema, con pistas, autoevaluación automática por palabras clave y respuesta modelo recomendada.
+  * **Roleplay Guiado (18 escenarios):** 2 escenarios de entrevista por cada módulo, filtrables por tema, con pistas, autoevaluación automática por palabras clave y respuesta modelo recomendada.
 * **🎮 Gamificación y UX:** Sistema de **XP**, **racha**, barra de **progreso** en `localStorage` y selector de **modo claro / oscuro**.
 
 ## 🚀 Cómo usar la app
@@ -46,5 +48,4 @@ Simplemente haz doble clic sobre el archivo `qa_prep_studio_offline.html` en tu 
 * **iPhone (Safari):** Abre el enlace → **Compartir** → **Agregar a inicio**.
 * **Android (Chrome):** Abre el enlace → menú de **3 puntos** → **Agregar a la pantalla principal**.
 
----
 *Ideal para practicar a diario desde cualquier dispositivo sin preocuparte por claves API ni cuotas de uso.*
